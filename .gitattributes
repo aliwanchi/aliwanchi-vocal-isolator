@@ -1,0 +1,13 @@
+# Satır sonlarını normalize et
+* text=auto
+
+# Windows batch dosyaları CRLF olmalı (yoksa cmd.exe bozulabilir)
+*.bat text eol=crlf
+
+# Python / metin dosyaları LF
+*.py  text eol=lf
+*.md  text eol=lf
+*.txt text eol=lf
+
+# İkili dosyalar
+*.png binary

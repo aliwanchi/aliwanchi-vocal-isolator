@@ -1,0 +1,11 @@
+# Aliwanchi Vocal Isolator — Python bağımlılıkları
+# ---------------------------------------------------------------------------
+# ÖNEMLİ: Bu dosya torch/torchaudio/torchvision'ı CPU sürümüyle kurar.
+# NVIDIA GPU (CUDA) hızlandırması için README'deki 3. adımı uygulayın:
+# torch'u cu128 index'ten force-reinstall edin. Detay README.md'de.
+# ---------------------------------------------------------------------------
+
+PySide6==6.11.1
+soundfile==0.14.0
+demucs==4.0.1
+audio-separator[gpu]==0.44.2

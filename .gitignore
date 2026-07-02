@@ -1,0 +1,38 @@
+# --- Sanal ortam (kullanıcı kendi kuracak) ---
+venv/
+.venv/
+env/
+
+# --- İndirilen AI modelleri (640MB+ — GitHub 100MB dosya limitini aşar) ---
+# Ultra Kalite / Ensemble modelleri ilk çalıştırmada otomatik iner.
+models_ultra/
+
+# --- Ayrılmış ses çıktıları ---
+output/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Test / geçici ses dosyaları ---
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+deneme*
+test_*
+uzun_test*
+*.log
+
+# --- Inno Setup derleme çıktısı (Setup.exe Releases'e yüklenir, repoya değil) ---
+installer/Output/
+*-Setup.exe
+
+# --- İşletim sistemi / editör ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
